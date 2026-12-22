@@ -1,0 +1,13 @@
+SB Property Care – Website
+
+1. Platzhalter: Alles in eckigen Klammern [ ... ] (gelb markiert) durch echte Angaben ersetzen,
+   in index.html, impressum.html und datenschutz.html. Danach in impressum.html und
+   datenschutz.html den gelben "Entwurf"-Kasten löschen.
+
+2. GitHub: Alle Dateien dieses Ordners über "Add file" -> "Upload files" hochladen.
+   Gleichnamige Dateien werden dabei automatisch ersetzt.
+
+3. Vercel: "Create New" -> "Project" -> Repository importieren -> Framework Preset "Other" -> Deploy.
+   Danach Domains -> sb-propertycare.de -> "Connect Existing Project".
+
+Schrift: Schibsted Grotesk, lokal eingebunden, SIL Open Font License.
