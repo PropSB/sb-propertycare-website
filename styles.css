@@ -103,6 +103,7 @@ p { margin: 0 0 1rem; }
 .ticket-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
 .ticket-grid .ticket { max-width: none; margin: 0; box-shadow: 0 1px 0 rgba(17,23,20,.04), 0 18px 40px -28px rgba(17,23,20,.35); border: 1px solid var(--line); }
 .ticket-grid .ticket li, .ticket-grid .ticket-foot { opacity: 1; transform: none; animation: none; }
+.ticket-grid .ticket-head small { background: #eef6f1; color: #1f6b45; font-weight: 500; padding: .2rem .65rem; border-radius: 999px; font-size: .8rem; }
 .examples-note { color: #8e9a94; font-size: .85rem; margin-top: 1.25rem; }
 @media (max-width: 760px) { .ticket-grid { grid-template-columns: 1fr; } }
 
