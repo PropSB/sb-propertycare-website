@@ -66,7 +66,7 @@ p { margin: 0 0 1rem; }
 .city-lit { fill: var(--mint); opacity: .55; filter: drop-shadow(0 0 10px rgba(127, 207, 162, .8)); }
 @media (prefers-reduced-motion: no-preference) {
   .city-lines path { stroke-dashoffset: 1; animation: draw 2.8s cubic-bezier(.5,.1,.25,1) forwards; }
-  .city-lit { opacity: 0; animation: lit 1s ease 2.2s forwards; }
+  .city-lit { opacity: 0; animation: lit 1s ease calc(2.2s + var(--i, 0) * .9s) forwards; }
 }
 @keyframes draw { to { stroke-dashoffset: 0; } }
 @keyframes lit { to { opacity: .55; } }
