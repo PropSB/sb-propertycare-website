@@ -60,6 +60,7 @@ p { margin: 0 0 1rem; }
 /* Neubau-Skizze im Hintergrund */
 .city { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: auto; z-index: 0; pointer-events: none;
   -webkit-mask-image: linear-gradient(to top, #000 45%, transparent 100%); mask-image: linear-gradient(to top, #000 45%, transparent 100%); }
+.fireworks { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; } /* Silvester, siehe feuerwerk.js */
 .city-back path { fill: #1c2f28; }
 .city-lines { fill: none; stroke: rgba(201, 221, 209, .28); stroke-width: 1; vector-effect: non-scaling-stroke; }
 .city-lines path { stroke-dasharray: 1; stroke-dashoffset: 0; }
